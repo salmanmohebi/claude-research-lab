@@ -1,0 +1,15 @@
+# ML artifacts
+wandb/
+mlruns/
+.neptune/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+outputs/
+.cache/
+
+# Data (uncomment what applies)
+# data/raw/
+# data/processed/

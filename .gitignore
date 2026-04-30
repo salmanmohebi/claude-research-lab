@@ -1,0 +1,10 @@
+# Local Claude Code state — never commit
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
